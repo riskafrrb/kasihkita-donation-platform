@@ -18,7 +18,7 @@
         <div class="min-h-screen flex flex-col sm:justify-center items-center pt-6 sm:pt-0 bg-gray-100 dark:bg-gray-900">
             <div>
                 <a href="/">
-                    <img src="{{ asset('images/logo.png') }}" alt="Logo Kasih Kita" class="w-20 h-20">
+                    <img src="{{ asset('images/logonew.png') }}" alt="Logo Kasih Kita" class="w-20 h-20">
                 </a>
             </div>
 

@@ -63,6 +63,9 @@ Route::get('/riwayat', [DonasiController::class, 'riwayat'])->middleware('auth')
 Route::get('/donasi/{donasi}/edit', [DonasiController::class, 'edit'])->name('donasi.edit');
 Route::put('/donasi/{donasi}', [DonasiController::class, 'update'])->name('donasi.update');
 
+//Lihat Donasi
+Route::get('/donasi/{donasi}', [DonasiController::class, 'show'])->name('donasi.show');
+
 // Hapus donasi
 Route::delete('/donasi/{donasi}', [DonasiController::class, 'destroy'])->name('donasi.destroy');
 
@@ -95,6 +98,6 @@ Route::get('/tentang', function () {
 Route::get('/kontak', function () {
     return view('kontak');
 })->name('kontak');
-
+Route::get('/admin/export-donasi', [AdminController::class, 'exportDonasi'])->name('admin.export.donasi');
 // Pastikan login controller diarahkan jika dibutuhkan manual (opsional)
 require __DIR__.'/auth.php';

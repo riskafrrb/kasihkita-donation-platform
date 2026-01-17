@@ -210,6 +210,7 @@ public function beriDonasi(Request $request, $id)
         'jumlah' => $validated['jumlah']
     ]);
 }
+
 public function pemasukan()
 {
     $userId = Auth::id();
@@ -220,6 +221,10 @@ public function pemasukan()
         ->get();
 
     return view('pemasukan', compact('donasis'));
+}
+public function show(Donasi $donasi)
+{
+    return view('donasi.show', compact('donasi'));
 }
 
 

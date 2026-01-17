@@ -62,5 +62,10 @@
         }
     });
 </script>
+<div class="text-center mt-4">
+    <a href="{{ route('admin.export.excel') }}" class="btn btn-success">
+        📥 Download Excel Donasi per Kampanye
+    </a>
+</div>
 
 @endsection

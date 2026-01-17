@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'Dashboard Pengguna - Kasih Kita')
+@section('title', 'Data Pemasukan - Kasih Kita')
 
 @section('content')
 <nav style="background-color: #f8f9fa; padding: 15px 30px; display: flex; justify-content: space-between; align-items: center;">

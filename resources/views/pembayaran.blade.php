@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'Pembayaran Donasi')
+@section('title', 'Pembayaran Donasi - Kasih Kita')
 
 @section('content')
 <div class="container py-5 max-w-xl mx-auto text-center">

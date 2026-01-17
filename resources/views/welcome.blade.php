@@ -8,12 +8,12 @@
     <div style="display: flex; align-items: center; gap: 10px;">
         @auth
             <a href="/" class="btn btn-sm btn-outline-success">Beranda</a>
-            <a href="{{ route('tentang') }}" class="btn btn-sm btn-outline-info">Tentang Kami</a>
+            <a href="{{ route('tentang') }}" class="btn btn-sm btn-outline-info">Tentang</a>
             <a href="{{ route('kontak') }}" class="btn btn-sm btn-outline-warning">Kontak</a>
             <a href="{{ route('dashboard') }}" class="btn btn-sm btn-info">Dashboard</a>
         @else
             <a href="/" class="btn btn-sm btn-outline-success">Beranda</a>
-            <a href="{{ route('tentang') }}" class="btn btn-sm btn-outline-info">Tentang Kami</a>
+            <a href="{{ route('tentang') }}" class="btn btn-sm btn-outline-info">Tentang</a>
             <a href="{{ route('kontak') }}" class="btn btn-sm btn-outline-warning">Kontak</a>
 
         @endauth

@@ -6,7 +6,7 @@
                 <!-- Logo -->
                 <div class="shrink-0 flex items-center">
                     <a href="{{ route('dashboard') }}">
-                        <img src="{{ asset('images/logo.png') }}" alt="Logo KasihKita" class="block h-9 w-auto">
+                        <img src="{{ asset('images/logonew.png') }}" alt="Logo KasihKita" class="block h-9 w-auto">
                     </a>
                 </div>
 
@@ -56,7 +56,7 @@
 
     @guest
         <x-dropdown-link :href="route('login')">
-            {{ __('Login') }}
+            {{ __('Masuk') }}
         </x-dropdown-link>
         <x-dropdown-link :href="route('register')">
             {{ __('Daftar') }}
@@ -100,7 +100,7 @@
      <div class="mt-3 space-y-1">
     @auth
         <x-responsive-nav-link :href="route('profile.edit')">
-            {{ __('Profile') }}
+            {{ __('Profil') }}
         </x-responsive-nav-link>
 
         <form method="POST" action="{{ route('logout') }}">
@@ -114,7 +114,7 @@
 
     @guest
         <x-responsive-nav-link :href="route('login')">
-            {{ __('Login') }}
+            {{ __('Masuk') }}
         </x-responsive-nav-link>
         <x-responsive-nav-link :href="route('register')">
             {{ __('Daftar') }}
